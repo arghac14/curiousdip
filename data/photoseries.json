@@ -1,5 +1,37 @@
 [
   {
+    "id": 29,
+    "title": "Keralam",
+    "subtext": "Frames from Kerala, its culture, people and beauty",
+    "isDeleted": false,
+    "isPinned": false,
+    "isSelectedStories": false,
+    "createdAt": "2026-11-18T22:33:00.000Z",
+    "publishId": "e2f3b7a8-bbd6-4233-8efa-04035f65d99f",
+    "photos": [
+      "https://res.cloudinary.com/arghac14/image/upload/v1796510724/curiousdip/photos/64c630a37f8f3cfbe4496a7d68c2bda8ce84914160813ad613997523360e0902.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1796510726/curiousdip/photos/cdc24ff74b415b974af889b104101fd7eeddc51efbf5fd22d921b41fe5f90514.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1796510729/curiousdip/photos/288d18b6ede30b0ed2e383a37210830784e3c022e2a172ac55e39e8933bedf8d.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1796510731/curiousdip/photos/44bd5ad728c98a91bc7924dcd3512d5e390a9de4cc78f6e73817b605f366353f.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1796510733/curiousdip/photos/e79f0b9ae8f7d98c60773e9ab178523607b6f13dd8f0f4cb1b606467513c1bcf.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1796510735/curiousdip/photos/3b1184201db72f3e6a1e29eec76d75c81d1904da4fe42dc4e32658ef595a115d.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1796510737/curiousdip/photos/ac3ac8988a41a2c66eba604d8fcddd306e273611689002ddd0e7054894e84364.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1796510740/curiousdip/photos/12bac40399a6d8d9f9a492a16e846fec4b7bf2d3393eb57a1439c8cdbcb5b8a1.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1796510742/curiousdip/photos/eb238c687c62593d5e9e899e429ac28773fb8ea1c9e508fcf981b5e842502861.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1796510744/curiousdip/photos/2c857912fe91d452434009cdcbd8a01d0293d5799f9fe8c9c93952e2b9e7324e.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1796510746/curiousdip/photos/cd6b330ecd6367ef829432879450c52de82a5b9f1d42ad36829df109e3c69e5c.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1796510749/curiousdip/photos/30df125aeffb9c099641f2968cc9b00940be26c87a8dfccf1632f66433bf1aee.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1796510751/curiousdip/photos/c385b15723e0dc2e129e6d7a991a7daac5b06468a224eca7725c181e0eff8d56.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1796510754/curiousdip/photos/48ff6f2a9dae59164bec66683ea308e171a2440fec4c3216320476d633e3d011.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1796510756/curiousdip/photos/4c1af502ff0e79a6cad193c8897609878504aa794cc2f218668b15dca039684d.webp"
+    ],
+    "genres": [
+      "Travel"
+    ],
+    "pinOrder": null,
+    "selectedStoryOrder": null
+  },
+  {
     "id": 28,
     "title": "Women's day 2026",
     "subtext": "Stories of quiet strength and grace through my lens.",
