@@ -1,5 +1,33 @@
 [
   {
+    "id": 30,
+    "title": "Hawa Mahal, Jaipur",
+    "subtext": "Frames from Hawa mahal, Jaipur",
+    "isDeleted": false,
+    "isPinned": false,
+    "isSelectedStories": false,
+    "createdAt": "2026-12-11T19:07:00.000Z",
+    "publishId": "a0aa0855-3da4-479f-ba37-efb2af1621c7",
+    "photos": [
+      "https://res.cloudinary.com/arghac14/image/upload/v1797016102/curiousdip/photos/b1e46e485a9631a298dccc58e661847c15c704048617d0b867d0d258fa2527cb.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797016104/curiousdip/photos/843fad05d8d9da10f3d7279a8315eb7aa08b0c7b56f706499709b01b26e33620.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797016107/curiousdip/photos/4605b19528a3bbad8c3bd6296cc80dbf12a832c64aa46f5790add1540a1da47b.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797016109/curiousdip/photos/87aceec5dd37b2d3ea2995587a780d7cb38d602d093cab1d8c982ed06baf7030.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797016111/curiousdip/photos/aafe0b5189561327da69211148bf5e07e969abd5a1e3c7bc8f1bbf4b560a0071.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797016114/curiousdip/photos/10032712e69849c5b4092f155cfefd01cb90b38aa182e6cfe7a92d53a8e27c8b.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797016116/curiousdip/photos/ef87d75b360cb8f94805a9b07a28a18c55b564f3b61e19fdb96eaeb477780ef0.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797016119/curiousdip/photos/bb09e7f8a7a9119a1f9516b27789d981c973524f7ea0ae406f4f486d3f1f6e6f.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797016121/curiousdip/photos/9c1bff06c520095f0b0b00f58ce6191b73beef99ac116afbf99acea30d51968e.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797016124/curiousdip/photos/eaee31ffe54f649dc0189fcbe98fc442451e8e15aa05cd7ddd3518feb8965944.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797016126/curiousdip/photos/e23ae9c9fa4fceb9731c8851d44c877bb1572a9413aa2227553db145cc879dc5.webp"
+    ],
+    "genres": [
+      "Travel"
+    ],
+    "pinOrder": null,
+    "selectedStoryOrder": null
+  },
+  {
     "id": 29,
     "title": "Keralam",
     "subtext": "Frames from Kerala, its culture, people and beauty",
