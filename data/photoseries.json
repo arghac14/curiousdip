@@ -1,5 +1,36 @@
 [
   {
+    "id": 31,
+    "title": "Postcards from Goa",
+    "subtext": "Frames from Goa across the years shot on iPhone",
+    "isDeleted": false,
+    "isPinned": false,
+    "isSelectedStories": false,
+    "createdAt": "2026-12-11T19:08:00.000Z",
+    "publishId": "cdb30614-b9e5-411d-9ffd-b648d0973eaa",
+    "photos": [
+      "https://res.cloudinary.com/arghac14/image/upload/v1797105906/curiousdip/photos/052d6237e9271e548204c9a9688760dbe2f428fe2f77154387c404a1b0e8b638.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797105908/curiousdip/photos/124e14529438af76fc795fc540ab4a955d483b9082ee1ccfe0218e1d88ee8e3b.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797105911/curiousdip/photos/7d5775ae075c7da576a7ac8cf83516db54d560e45f60d86e4ad21150bc0cfe7c.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797105913/curiousdip/photos/b0bebc286448c184da5cb940fb769738bc7dac95b1f81db20f7d985875a104ae.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797105915/curiousdip/photos/913f8bdf1d16fbbef70c05499fc62a10345448760234063e019f682ebd7cbebf.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797105917/curiousdip/photos/b78d85030378b1f01d285adb1df67e4fa6169413be733bc29f7cf79907326476.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797105919/curiousdip/photos/da3ab778f139010c23dc32997a412edddd2679cc92e873d37ebbcb6fde934d00.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797105921/curiousdip/photos/9f9a965a97904a9c2464776c9782a2602645d91e2c7d93e62ddc2193bce167a1.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797105924/curiousdip/photos/c656306a558c761f31d36f6d80a519dd387bd1577b7bd7a3bca995a874f12ef1.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797105926/curiousdip/photos/f8c2d9df56789f454fcce20f9cc2d27a7d0754147b2b078c67d881f59f9b85d8.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797105929/curiousdip/photos/b2898d9729cdc64581daaac871cec023c42ef48cf83e328421cb8939b9a252e1.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797105931/curiousdip/photos/408d17960ce731e47b25aaa51d1b93f4f3be74173e1c96ecb72f8c9633543d21.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797105933/curiousdip/photos/7ff11a7a88fa7ad486eaa23f3199acde442fc288a27b47c88224cf42eb98586c.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797105935/curiousdip/photos/a57b71c3ad05b34b52b31f8c47c26e372b8dd77a2ff2b061f914c5901801803d.webp"
+    ],
+    "genres": [
+      "Travel"
+    ],
+    "pinOrder": null,
+    "selectedStoryOrder": null
+  },
+  {
     "id": 30,
     "title": "Hawa Mahal, Jaipur",
     "subtext": "Frames from Hawa mahal, Jaipur",
