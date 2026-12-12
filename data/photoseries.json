@@ -1,5 +1,32 @@
 [
   {
+    "id": 32,
+    "title": "Faces of Theyyam",
+    "subtext": "Portraits from Theyyam.",
+    "isDeleted": false,
+    "isPinned": false,
+    "isSelectedStories": false,
+    "createdAt": "2026-12-12T20:09:00.000Z",
+    "publishId": "55fb5a7b-34e9-4387-932d-901c1e892e70",
+    "photos": [
+      "https://res.cloudinary.com/arghac14/image/upload/v1797106249/curiousdip/photos/80d47f83e2aac61f07d09e9d403281abc77a2e9cb4b1a414c66b8ba66927a766.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797106251/curiousdip/photos/a900694cdc566d1f080270922f6ac6c1441d18d6eea3e4571cce902fc63bfad8.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797106254/curiousdip/photos/cc456543642880a5b07ea3f0e2bf198d53b8a2d31f5be9e26abc84f481874769.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797106256/curiousdip/photos/19878a910bfeb4e7f0db89307c82f1a79eccdc7e1bb999af9e890c096214423c.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797106259/curiousdip/photos/020440cb205e3bbc1e5482d19c6f93639bd9754b93b45fb3f1fa2a7a6592fc4d.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797106261/curiousdip/photos/3a2b7c141de607f5cad46363dfe27487062d688883ac071144fc4067600f87c8.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797106263/curiousdip/photos/80cdaa040bf1035dd4db68945cb17bf07aaf4410006e94771782a3d127bd26de.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797106266/curiousdip/photos/a2cc19249e9b4abc3da806deedace0bc9744e24a1aa9b9dfad3dc5cf37404f26.webp",
+      "https://res.cloudinary.com/arghac14/image/upload/v1797106268/curiousdip/photos/da217b2fabc47aa6f91cb56c1b5f085187b8b932c46d0152f95c7dceb97e8d97.webp"
+    ],
+    "genres": [
+      "Portraits",
+      "Documentary"
+    ],
+    "pinOrder": null,
+    "selectedStoryOrder": null
+  },
+  {
     "id": 31,
     "title": "Postcards from Goa",
     "subtext": "Frames from Goa across the years shot on iPhone",
